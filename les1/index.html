@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>site</title>
+</head>
+<body>
+    <form action="/submit" method="post"><!--создание формы(тип выделение пространства на экране)-->
+        <label>Имя:</label><br><!--создание отдельного текста, <br> - отступ на следующую строку-->
+        <input type="text" name="username"><br><br><!--создание поля для ввода текста указывается тип и задается название переменной для дальнейшего использования-->
+        <!--при создании поля можно также использова placeholder - текст который будет полупрозрачный в нем-->    
+        <label>Email:</label><br>
+        <input type="email" name="email"><br><br><!--типы важно указывать, например с этим типом, сайт требует наличие @ в тексте-->
+
+        <label>Пароль:</label><br>
+        <input type ="password" name="password"><br><br><!--а здесь закрывает текст точечками-->
+
+        <button type="submit">Регистрироваться</button><!--создание кнопки и также тип указывается-->
+    </form>
+</body>
+</html>
